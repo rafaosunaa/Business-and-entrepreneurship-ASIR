@@ -1,51 +1,59 @@
-# Business and entrepreneurship
- Final Project for the Course "Business and Entrepreneurial Initiative"  In this project, I have developed a proposal for the hypothetical establishment of “BOSS,” a nightclub-pub in the city center of Córdoba. The venue aims to cater to a young to middle-aged audience, featuring two distinct areas for lively partying and a more relaxed atmosphere.
+# BOSS · diseño de un negocio en Córdoba
 
+![ASIR · Plan de empresa · Organización](docs/images/tecnologias.svg)
 
-## Final Project: Creation of “BOSS” - Nightclub-Pub in Córdoba
-As part of the Business and Entrepreneurial Initiative course, we present our final project, which outlines the hypothetical opening of a nightlife establishment called “BOSS,” located in the city center of Córdoba. This project arises from the increasing demand for entertainment spaces for a young to middle-aged audience seeking an appropriate atmosphere to socialize and have fun.
+El proyecto estudia la apertura hipotética de una discoteca con dos ambientes en el centro de Córdoba. La elección del local afecta al recorrido de los clientes, al reparto de tareas y a las necesidades de financiación.
 
-### Justification of the Project
-The decision to open a nightclub-pub stems from a thorough market analysis, where we evaluated various options, including the idea of a fast-food venue. While the latter shows high demand, the competition in that sector is intense and constantly growing, which could hinder the viability and sustainability of the project.
+<p align="center">
+<img src="docs/images/plano.jpg" alt="Distribución del local" width="48%"> <img src="docs/images/organizacion.jpg" alt="Organigrama" width="48%">
+</p>
 
-In contrast, the concept of a nightlife establishment, particularly one like “BOSS,” presents a unique opportunity in Córdoba, where the availability of such venues has not kept pace with demand.
+_Plano y organigrama extraídos de las páginas 6 y 8 del plan de empresa._
 
-## Structure of the Establishment
-“BOSS” will be designed to attract a diverse clientele, creating an environment that satisfies different customer preferences. The venue will be divided into two areas:
+## Guía de los documentos
 
-Party Zone: A lively space where the music plays loudly, inviting customers to dance and enjoy a vibrant experience.
+| Documento | Qué conviene observar |
+|:---|:---|
+| [Elección del servicio](final_project.pdf) | La propuesta compara el ocio nocturno con la alternativa de comida rápida. La diferenciación se concreta en una zona de actividad y otra destinada a conversar. |
+| [Espacio y operación](final_project.pdf) | Los planos de las páginas 6 y 7 permiten situar los ambientes y relacionarlos con el organigrama de la página 8. Son dos representaciones complementarias del mismo negocio. |
+| [Forma jurídica y financiación](final_project.pdf) | La memoria reúne en un mismo plan la organización y los recursos que requiere la apertura. Las hipótesis corresponden al ejercicio académico. |
 
-Relax Zone: A quieter area that allows customers to socialize without the interruption of loud music. This space will be ideal for groups wanting to sit and chat while enjoying their drinks.
+## Recorrido de lectura
 
-Additionally, themed parties will be organized, and renowned DJs will be hired to attract a broader and more diverse audience, fostering an inclusive atmosphere.
+```mermaid
+flowchart LR
+    A["Público objetivo"] --> B["Distribución del local"]
+    B --> C["Personal y turnos"]
+    C --> D["Necesidades de financiación"]
+```
 
-### Regulatory Compliance
-The project plans to comply with all current regulations and generate the necessary documentation for its opening, ensuring a safe and legal establishment that contributes to the vibrancy of nightlife in Córdoba.
+## Cómo explorar la entrega
 
-### Documentation
-In the documentation folder, you will find various PDFs required for the venue's opening, including licenses, permits, and other necessary documents to comply with the regulations.
+Abre la memoria con un lector PDF y sigue el índice desde la idea de negocio hasta el plan de organización. Para revisar una decisión, localiza primero su efecto en el plano y después identifica qué puesto tendría que asumirla.
 
+### Caso de análisis
 
+Si ambos ambientes funcionan a la vez, ¿qué tareas de atención necesitan cobertura simultánea? El plano permite localizar esos puntos y el organigrama ayuda a detectar qué responsabilidades se acumularían durante una hora punta.
 
-## Trabajo Final: Creación de “BOSS” - Discoteca-Pub en Córdoba
-En el marco de la asignatura Empresa e Iniciativa Emprendedora, presentamos nuestro trabajo final, donde exponemos la creación supuesta de un establecimiento de ocio nocturno llamado “BOSS”, ubicado en el centro de la ciudad de Córdoba. Este proyecto nace de la creciente demanda de espacios de entretenimiento para un público joven y de mediana edad, que busca disfrutar de un ambiente adecuado para socializar y divertirse.
+## Del plano a la viabilidad económica
 
-### Justificación del Proyecto
-La decisión de abrir una discoteca-pub surge tras un análisis exhaustivo del mercado, donde se evaluaron diferentes opciones, incluida la idea de un local de comida rápida. Aunque este último tipo de negocio muestra una alta demanda, la competencia en el sector es intensa y en constante crecimiento, lo que podría dificultar la viabilidad y sostenibilidad del proyecto.
+La página 9 plantea BOSS S. L. con 30.000 € de capital y dos participaciones del 50 %. Corresponden 15.000 € a cada socio. Ese capital inicial debe distinguirse del margen que genera una noche de actividad.
 
-En contraste, el concepto de un establecimiento de ocio nocturno, especialmente uno como “BOSS”, se presenta como una oportunidad única en Córdoba, donde la oferta de este tipo de locales no ha crecido al mismo ritmo que la demanda.
+Para evaluar el diseño, se puede dividir el coste fijo por noche entre el margen por ticket (precio medio menos coste variable) y redondear hacia arriba, siempre que el margen sea positivo. El resultado estima cuántos tickets cubrirían el coste.
 
-### Estructura del Establecimiento
-“BOSS” se diseñará para atraer a una clientela diversa, creando un ambiente que satisfaga las diferentes preferencias de los clientes. El local se dividirá en dos zonas:
+| Escenario propuesto | Dato que habría que registrar | Decisión |
+|:---|:---|:---|
+| Apertura de una sola zona | Tickets por hora y espera en barra | Dimensionar el turno mínimo |
+| Dos ambientes simultáneos | Margen adicional frente al coste del refuerzo | Decidir a partir de qué demanda abrir la segunda zona |
 
-Zona de Fiesta: Un espacio animado donde la música suena fuerte, invitando a los clientes a bailar y disfrutar de una experiencia vibrante.
+Son criterios para estudiar la propuesta académica. La memoria no aporta ventas observadas para calcular esos umbrales.
 
-Zona Relax: Un área más tranquila que permitirá a los clientes socializar sin la interrupción del ruido de la música alta. Este espacio será ideal para grupos que deseen sentarse y conversar mientras disfrutan de las bebidas.
+## Verificación y límites
 
-Además, se organizarán fiestas temáticas y se contratarán DJs reconocidos para atraer a un público más amplio y diverso, fomentando un ambiente inclusivo.
+Se abrió el documento de 26 páginas y se comprobaron los planos y el organigrama. Proyecto documental sin aplicación ejecutable.
 
-### Cumplimiento Normativo
-El proyecto contempla cumplir con toda la normativa vigente y generar la documentación necesaria para su apertura, garantizando así un establecimiento seguro y legal que contribuya al dinamismo del ocio nocturno en Córdoba.
+**Próximo paso.** Vincular aforo, demanda por franja y coste de personal en una hoja de escenarios antes de evaluar la viabilidad actual.
 
-### Documentación
-En la carpeta documentación se encuentran los diferentes PDF que se requieren para la apertura del local, incluyendo licencias, permisos y otros documentos necesarios para el cumplimiento de la normativa.
+---
+
+Rafael Osuna Ventura · [Licencia](LICENSE)
